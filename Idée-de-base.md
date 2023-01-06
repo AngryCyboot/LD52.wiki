@@ -9,6 +9,13 @@ Gameplay divisé en deux étapes, une vue extérieure avec les éléments second
 
 Tour par tour, avec autant d'actions que de survivants.
 
+ressources :
+- eau
+- electricité
+- caca
+- bouffe
+- oxygène
+
 Affecté les survivants aux différentes tâches (réparer oxygéne, réparer eau, améliorer le champ par exemple)
 
 les tâches se font dans un certain ordre
