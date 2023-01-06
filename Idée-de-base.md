@@ -9,6 +9,13 @@ Gameplay tour par tour, avec autant d'actions que de survivants.
 
 Tour divisé en planification et calcul des résultats
 
+Calculs : 
+- passe d'un batiment a l'autre dans un ordre définit (élec prems)
+- répare OU produit si fonctionel
+- consomme d'abors ce qui est produit fraichement puis le contenu accessible des stocks
+- stocks le reste des prod (oxy bouffe elec détruit au dela de max) (eau caca gelé au dela du max)
+- dégél le caca et l'eau si place dans les stocks
+
 Vue divisé en deux, une vue extérieure avec les éléments secondaires et une vue du champ de carotte.
 
 stocks de ressources ameillorable (ingé) et déstructible par event
@@ -30,6 +37,11 @@ Batiments :
 - traitement des eaux (elec => eau caca) [réparer/booster caca (Chi)]
 - centrale electrique (elec) [réparer]
 - sistèmes vitaux (elec => oxy) [réparer/booster(chi)]
+- stockage d'eau 
+- frigo
+- batterie
+- reservoir a caca
+- reserve d'oxy
 
 Affecté les survivants aux différentes tâches (réparer oxygéne, réparer eau, améliorer le champ par exemple)
 
