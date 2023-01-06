@@ -11,6 +11,10 @@ Tour par tour, avec autant d'actions que de survivants.
 
 Affecté les survivants aux différentes tâches (réparer oxygéne, réparer eau, améliorer le champ par exemple)
 
+les tâches se font dans un certain ordre
+
+les tâches peuvent échouer si une condition manque
+
 Les survivants on des spécialités
 
 Planification des récoltes fonction des plantations.
