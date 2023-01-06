@@ -9,7 +9,7 @@ Gameplay divisé en deux étapes, une vue extérieure avec les éléments second
 
 Tour par tour, avec autant d'actions que de survivants.
 
-stockage ameillorable et déstructible par event
+stocks de ressources ameillorable et déstructible par event
 
 ressources :
 - eau
