@@ -1,4 +1,5 @@
 
+3D Low poly
 
 On vit sur une planète hostile, on est une dizaine de personne.
 
