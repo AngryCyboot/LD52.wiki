@@ -18,6 +18,12 @@ ressources :
 
 Affecté les survivants aux différentes tâches (réparer oxygéne, réparer eau, améliorer le champ par exemple)
 
+différentes plantes : 
+- besoin d'eau
+- prod d'oxygène
+- temps de pousse
+- conservation en terre
+
 les tâches se font dans un certain ordre
 
 les tâches peuvent échouer si une condition manque
