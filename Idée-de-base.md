@@ -17,6 +17,7 @@ Calculs :
 - stocks le reste des prod (oxy bouffe elec détruit au dela de max) (eau caca gelé au dela du max)
 - dégél le caca et l'eau si place dans les stocks
 
+donc par ressource var "stockDispo" , "prod" et pour eau et caca var ""stockNonDispo"
 
 Vue divisé en deux, une vue extérieure avec les éléments secondaires et une vue du champ de carotte.
 
