@@ -31,8 +31,8 @@ les tâches se font dans un certain ordre
 les tâches peuvent échouer si une condition manque
 
 Les survivants on des spécialités : 
-- botaniste (bonus prod bouffe / 50% chancede répar)
+- botaniste (bonus prod bouffe / 50% répar)
 - ingé (100% chance de répar)
-- chimiste (multyplicateur de caca)
+- chimiste (multyplicateur de caca / 50% répar)
 
 Planification des récoltes fonction des plantations.
