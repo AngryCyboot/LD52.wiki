@@ -5,9 +5,11 @@ On vit sur une planète hostile, on est une dizaine de personne.
 
 Objectif de survie jusqu'au secours, multiplier par le nombre de survivants.
 
-Gameplay divisé en deux étapes, une vue extérieure avec les éléments secondaires et une vue du champ de carotte.
+Gameplay tour par tour, avec autant d'actions que de survivants.
 
-Tour par tour, avec autant d'actions que de survivants.
+Tour divisé en planification et calcul des résultats
+
+Vue divisé en deux, une vue extérieure avec les éléments secondaires et une vue du champ de carotte.
 
 stocks de ressources ameillorable (ingé) et déstructible par event
 
