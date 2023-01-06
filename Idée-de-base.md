@@ -12,9 +12,11 @@ Tour divisé en planification et calcul des résultats
 Calculs : 
 - passe d'un batiment a l'autre dans un ordre définit (élec prems)
 - répare OU produit si fonctionel
+- les gens mangent et boivent
 - consomme d'abors ce qui est produit fraichement puis le contenu accessible des stocks
 - stocks le reste des prod (oxy bouffe elec détruit au dela de max) (eau caca gelé au dela du max)
 - dégél le caca et l'eau si place dans les stocks
+
 
 Vue divisé en deux, une vue extérieure avec les éléments secondaires et une vue du champ de carotte.
 
