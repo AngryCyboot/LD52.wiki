@@ -12,11 +12,17 @@ Tour par tour, avec autant d'actions que de survivants.
 stocks de ressources ameillorable et déstructible par event
 
 ressources :
-- eau
-- electricité
+- eau (pourcentage)
+- electricité 
 - caca
 - bouffe
 - oxygène
+
+Batiments : 
+- champs (eau oxy elec => bouffe) [planter/arroser/fertiliser/récolter]
+- traitement des eaux (elec => eau caca) [réparer/booster caca]
+- centrale electrique (elec) [réparer]
+- sistèmes vitaux (elec => oxy) [réparer/booster]
 
 Affecté les survivants aux différentes tâches (réparer oxygéne, réparer eau, améliorer le champ par exemple)
 
@@ -33,6 +39,6 @@ les tâches peuvent échouer si une condition manque
 Les survivants on des spécialités : 
 - botaniste (bonus prod bouffe / 50% répar)
 - ingé (100% chance de répar)
-- chimiste (multiplicateur de caca / 50% répar)
+- chimiste (multiplicateur de caca/oxy / 50% répar)
 
 Planification des récoltes fonction des plantations.
