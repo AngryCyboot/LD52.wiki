@@ -9,7 +9,7 @@ Gameplay divisé en deux étapes, une vue extérieure avec les éléments second
 
 Tour par tour, avec autant d'actions que de survivants.
 
-stocks de ressources ameillorable et déstructible par event
+stocks de ressources ameillorable (ingé) et déstructible par event
 
 ressources :
 - eau (pourcentage)
@@ -19,10 +19,10 @@ ressources :
 - oxygène
 
 Batiments : 
-- champs (eau oxy elec => bouffe) [planter/arroser/fertiliser/récolter]
-- traitement des eaux (elec => eau caca) [réparer/booster caca]
+- champs (eau oxy elec => bouffe) [planter(bot)/arroser/fertiliser(bot)/récolter]
+- traitement des eaux (elec => eau caca) [réparer/booster caca (Chi)]
 - centrale electrique (elec) [réparer]
-- sistèmes vitaux (elec => oxy) [réparer/booster]
+- sistèmes vitaux (elec => oxy) [réparer/booster(chi)]
 
 Affecté les survivants aux différentes tâches (réparer oxygéne, réparer eau, améliorer le champ par exemple)
 
