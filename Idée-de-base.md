@@ -13,6 +13,11 @@ Vue divisé en deux, une vue extérieure avec les éléments secondaires et une 
 
 stocks de ressources ameillorable (ingé) et déstructible par event
 
+events aléatoires après les calculs: 
+- météorite (detruit un batiment)
+- tempête de sable (plsr tours réduit/bloque/réduit prod élec)
+- arrivée de survivants
+
 ressources :
 - eau (pourcentage)
 - electricité 
